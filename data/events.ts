@@ -1427,6 +1427,186 @@ export const events: EventItem[] = [
     ]
   },
   {
+    "slug": "monthly-reflection-circle",
+    "title": "Monthly Reflection Circle",
+    "titleRu": "Пространство для рефлексии",
+    "start": "2026-12-04T19:00:00.000-08:00",
+    "end": "2026-12-04T20:30:00.000-08:00",
+    "language": "Russian",
+    "format": "Online",
+    "placeName": null,
+    "address": null,
+    "lat": null,
+    "lng": null,
+    "mapsLink": null,
+    "registrationLink": "https://forms.gle/CqGYFPGVqEDBrueQ7",
+    "joinLink": null,
+    "recordingLink": null,
+    "tags": [
+      "Well-Being",
+      "Goal setting"
+    ],
+    "short": "A free 90-minute online reflection circle with Liudmila Gishman — look back at the month, set intentions, and connect with other women.",
+    "shortRu": "Бесплатная онлайн-встреча с Людмилой Гишман: подвести итоги месяца, наметить приоритеты и пообщаться с другими женщинами.",
+    "description": [
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Liudmila Gishman invites you to a free online "
+          },
+          {
+            "text": "Monthly Reflection Circle",
+            "bold": true
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "The idea: once a month, slow down for 90 minutes, step back from tasks and deadlines, and notice how much you've already accomplished — then think about what you want more of, at work and beyond."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "What we'll do:"
+          }
+        ]
+      },
+      {
+        "type": "ul",
+        "items": [
+          [
+            {
+              "text": "Look back at the month's wins and notice your progress at work"
+            }
+          ],
+          [
+            {
+              "text": "Think about what you want right now, in your career and beyond it"
+            }
+          ],
+          [
+            {
+              "text": "Set a few priorities and intentions for the coming month"
+            }
+          ],
+          [
+            {
+              "text": "Share your thoughts and get inspired by other women's ideas"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "This isn't a lecture or a training — it's a shared practice of reflection and planning. Liudmila will bring reflection questions and facilitate the conversation; everyone gets time to think about themselves and a chance to exchange thoughts with the group."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "No recording",
+            "bold": true
+          },
+          {
+            "text": " — so we can keep the space open and confidential."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Зlease fill out a short form: "
+          },
+          {
+            "text": "https://forms.gle/CqGYFPGVqEDBrueQ7",
+            "href": "https://forms.gle/CqGYFPGVqEDBrueQ7"
+          },
+          {
+            "text": " (3–5 minutes) to help Liudmila understand your expectations and make the meetup genuinely useful. \n\nSlow down, take a breath, and make time for yourself with us."
+          }
+        ]
+      }
+    ],
+    "descriptionRu": [
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Идея этой встречи — создать пространство, где мы можем раз в месяц немного замедлиться, выдохнуть и уделить время себе. В нашей работе часто столько задач, встреч, дедлайнов и планов, что мы постоянно думаем о том, что ещё нужно сделать. А вот остановиться и заметить, сколько всего уже получилось, подумать о своих желаниях и решить, чему хочется уделить внимание дальше, времени часто не хватает."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Предлагаем вот такой формат встреч:\n✨ Подвести итоги месяца и заметить свои рабочие достижения.\n✨ Подумать, чего хочется именно сейчас в работе и за её пределами.\n✨ Определить несколько приоритетов и намерений на следующий месяц.\n✨ Поделиться своими мыслями и вдохновиться идеями других женщин."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Это будет не лекция и не тренинг, а совместная практика рефлексии и планирования. От Людмилы — вопросы для рефлексии и фасилитация встречи. У каждой будет время подумать о себе и возможность обменяться мыслями с другими участницами."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Записи не будет, чтобы у нас было пространство для открытого и доверительного общения."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Для участия нужно будет заполнить небольшую анкету https://forms.gle/CqGYFPGVqEDBrueQ7 (3–5 минут). Мне важно понять ваши ожидания и сделать встречу действительно полезной."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Если вам тоже хочется иногда остановиться, выдохнуть и уделить время себе - буду рада видеть вас!"
+          }
+        ]
+      }
+    ],
+    "cover": "/images/events/cover-monthly-reflection-circle-3ec944e2f7.jpg",
+    "speakers": [
+      {
+        "id": "liudmila-gishman",
+        "name": "Liudmila Gishman",
+        "position": "Senior Technical Program Manager",
+        "company": "Google",
+        "bio": "I am a Senior Technical Program Manager at Google and a coach for tech professionals who want to grow in their careers without burnout.\n\nWith 15 years in tech across program management and quality engineering, I’ve worked in diverse sectors including video calling, news regulation, travel, and e-commerce. My career has been built on collaborating with cross-functional teams across multiple continents and time zones, including navigating both role and team transitions during my time at Google.",
+        "bioRu": "Людмила Гишман —  Senior Technical Program Manager в Google, а также коуч для IT-специалистов, которые хотят расти в карьере без выгорания. За 15 лет в IT она работала в управлении программами и в QA, в самых разных направлениях: видеосвязь, регулирование новостного контента, путешествия и электронная коммерция. Её карьера построена на работе с кросс-функциональными командами на разных континентах и в разных часовых поясах. В Google ей довелось пройти и через смену роли, и через переход в другую команду.",
+        "photo": "/images/events/speaker-liudmila-gishman-d13485c746.jpg",
+        "linkedin": "https://www.linkedin.com/in/liudmila-gishman/",
+        "website": null
+      }
+    ]
+  },
+  {
     "slug": "practicing-ai-together-2026-12-04",
     "title": "Practicing AI Together",
     "titleRu": "Практикуем AI вместе",
