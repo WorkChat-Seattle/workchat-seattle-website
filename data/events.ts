@@ -44,6 +44,297 @@ export type EventItem = {
 
 export const events: EventItem[] = [
   {
+    "slug": "networking-meetup-with-accountant-alexsandra-litmanovich",
+    "title": "Networking + Meetup with Accountant Alexsandra Litmanovich",
+    "titleRu": "Нетворкинг + встреча с бухгалтером Александрой Литманович",
+    "start": "2026-02-23T01:00:00.000+00:00",
+    "end": "2026-02-23T03:30:00.000+00:00",
+    "language": "Russian",
+    "format": "In person",
+    "placeName": "Agave Cocina & Cantina",
+    "address": "17158 Redmond Way #180\nRedmond, WA 98052",
+    "lat": 47.6719611,
+    "lng": -122.1117501,
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=Agave+Cocina+%26+Cantina+17158+Redmond+Way+%23180+Redmond%2C+WA+98052",
+    "registrationLink": null,
+    "joinLink": null,
+    "recordingLink": null,
+    "tags": [
+      "Networking",
+      "Personal Finance"
+    ],
+    "short": "A networking meetup and consultation with accountant Alexsandra Litmanovich.",
+    "shortRu": "Нетворкинг-встреча и консультация с бухгалтером Александрой Литманович.",
+    "description": [
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "An evening that combines warm networking with useful expert advice — just in time for tax season. The special guest is accountant Alexsandra Litmanovich."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "As tax season begins, you can:"
+          }
+        ]
+      },
+      {
+        "type": "ul",
+        "items": [
+          [
+            {
+              "text": "get useful information;"
+            }
+          ],
+          [
+            {
+              "text": "ask your own questions;"
+            }
+          ],
+          [
+            {
+              "text": "sort out the details;"
+            }
+          ],
+          [
+            {
+              "text": "learn how to prepare to file your taxes without stress."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Questions sent in advance help the speaker prepare."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "The meetup takes place in a restaurant, so you can order dinner and drinks and combine business with pleasure. Seating is limited to 30–35 people."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Evening program:"
+          }
+        ]
+      },
+      {
+        "type": "ul",
+        "items": [
+          [
+            {
+              "text": "dinner, introductions, and networking;"
+            }
+          ],
+          [
+            {
+              "text": "the accountant's talk and Q&A;"
+            }
+          ],
+          [
+            {
+              "text": "open conversation and new connections."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Organized by Milana Alderman."
+          }
+        ]
+      }
+    ],
+    "descriptionRu": [
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Вечер, в котором мы объединили тёплый нетворкинг и полезную экспертную информацию — ведь сейчас самое актуальное время поговорить о налогах. Специальный гость — бухгалтер Александра Литманович."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Начинается налоговый сезон, и у вас будет возможность:\n- получить полезную информацию;\n- задать свои вопросы;\n- разобраться в нюансах;\n- понять, как подготовиться к подаче налогов без стресса."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Вопросы, присланные заранее, помогут спикеру лучше подготовиться."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Встреча проходит в ресторане — можно заказать ужин и напитки и совместить приятное с полезным. Количество мест ограничено (30–35 человек)."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Программа вечера:\n- ужин, знакомства и нетворкинг;\n- выступление бухгалтера и ответы на вопросы;\n- свободное общение и новые знакомства."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Организатор — Милана Олдерман."
+          }
+        ]
+      }
+    ],
+    "cover": "/images/events/cover-networking-meetup-with-accountant-alexsandra-litmanovich-a60d8b862e.jpg",
+    "speakers": [
+      {
+        "id": "alexsandra-litmanovich",
+        "name": "Alexsandra Litmanovich",
+        "position": "Accountant, Owner",
+        "company": "Tax and Business Solutions LLC",
+        "bio": "Alexsandra Litmanovich is an accountant and the owner of Tax and Business Solutions LLC, a Puget Sound tax and accounting practice serving individual and business clients across the US.",
+        "bioRu": "Александра Литманович — бухгалтер, владелица Tax and Business Solutions LLC, налоговой и бухгалтерской практики в районе Пьюджет-Саунд, которая обслуживает частных и бизнес-клиентов по всей стране.",
+        "photo": "/images/events/speaker-alexsandra-litmanovich-18b3879abe.jpg",
+        "linkedin": "https://www.linkedin.com/in/taxandbusinessolutionsllc/",
+        "website": "https://www.altaxservicesllc.com/"
+      }
+    ]
+  },
+  {
+    "slug": "careers-in-public-service-workshop-with-kendall-hodson",
+    "title": "Careers in Public Service: Workshop with Kendall Hodson",
+    "titleRu": "Карьера в государственном секторе: воркшоп с Кендалл Ходсон",
+    "start": "2026-05-22T01:00:00.000+00:00",
+    "end": "2026-05-22T03:00:00.000+00:00",
+    "language": "English",
+    "format": "In person",
+    "placeName": "The Lucky Pen",
+    "address": "8275 166th Ave NE, Ste 202\nRedmond, WA 98052",
+    "lat": 47.6764855,
+    "lng": -122.1194204,
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=8275+166th+Ave+NE%2C+Ste+202+Redmond%2C+WA+98052",
+    "registrationLink": null,
+    "joinLink": null,
+    "recordingLink": null,
+    "tags": [
+      "Industry Insights",
+      "Career Growth"
+    ],
+    "short": "A workshop exploring career opportunities in public service with Kendall Hodson.",
+    "shortRu": "Воркшоп о карьерных возможностях в госструктурах с Кендалл Ходсон.",
+    "description": [
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "An in-person session with Kendall Hodson, Chief of Staff for King County Elections. Kendall oversees HR, finance, communications, and legislative policy. She holds a Master's degree in Public Policy from Harvard University and has an extensive background in state and federal government."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "What we discuss:"
+          }
+        ]
+      },
+      {
+        "type": "ul",
+        "items": [
+          [
+            {
+              "text": "how to build a career in the US public sector;"
+            }
+          ],
+          [
+            {
+              "text": "behind the scenes: how election security and community engagement work;"
+            }
+          ],
+          [
+            {
+              "text": "essential skills for leadership roles in government."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Bring your questions about election security and explore new career paths. The session is open to teenagers and adults."
+          }
+        ]
+      }
+    ],
+    "descriptionRu": [
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Мы встретимся с Кендалл Ходсон, руководителем аппарата (Chief of Staff) избирательной службы округа Кинг (King County Elections). Кендалл курирует HR, финансы, коммуникации и законодательную политику. У неё степень магистра в области государственной политики Гарвардского университета и большой опыт работы в органах власти штата и на федеральном уровне."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "О чём поговорим:\n- как построить карьеру в государственном секторе США;\n- что происходит за кулисами: как устроены безопасность выборов и работа с местными сообществами;\n- какие навыки нужны для руководящих ролей в госструктурах."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Приходите с вопросами о выборах и открывайте для себя новые карьерные пути. Встреча открыта для подростков и взрослых."
+          }
+        ]
+      }
+    ],
+    "cover": "/images/events/cover-careers-in-public-service-workshop-with-kendall-hodson-48ec659db8.jpg",
+    "speakers": [
+      {
+        "id": "kendall-hodson",
+        "name": "Kendall Hodson",
+        "position": "Chief of Staff",
+        "company": "King County Elections",
+        "bio": "Kendall Hodson has been Chief of Staff for King County Elections since 2016, overseeing HR, finance, communications, external affairs and legislative policy. She holds a Master's degree in Public Policy from Harvard University and has an extensive background in state and federal government.",
+        "bioRu": "Кендалл Ходсон — с 2016 года руководитель аппарата (Chief of Staff) избирательной службы округа Кинг: курирует HR, финансы, коммуникации, внешние связи и законодательную политику. Магистр государственной политики Гарвардского университета, большой опыт работы в органах власти штата и на федеральном уровне.",
+        "photo": "/images/events/speaker-kendall-hodson-302032277d.jpg",
+        "linkedin": "https://www.linkedin.com/in/kendall-hodson-45a5a882/",
+        "website": null
+      }
+    ]
+  },
+  {
     "slug": "career-proof-yourself-linkedin-positioning",
     "title": "Career-Proof Yourself: LinkedIn Positioning",
     "titleRu": "Позиционирование в LinkedIn",
@@ -1382,7 +1673,7 @@ export const events: EventItem[] = [
         ]
       }
     ],
-    "cover": "/images/events/cover-practicing-ai-together-2026-12-18.jpg",
+    "cover": "/images/events/cover-practicing-ai-together-367596e4f8.jpg",
     "speakers": [
       {
         "id": "tatyana-yakushev",
@@ -1391,7 +1682,7 @@ export const events: EventItem[] = [
         "company": "Microsoft",
         "bio": "Tatyana Yakushev is a Principal Software Architect at Microsoft with more than 25 years of experience in product development and team leadership at major tech companies and startups. In Microsoft's Azure Data team she builds AI-powered solutions and works deeply with data, AI, and large-scale analytics systems. Before Microsoft, she worked at Amazon, Tableau, and a startup, and has switched between software engineer and manager roles several times.\n\nTatyana runs the \"Practicing AI Together\" workshop series and is starting group mentoring sessions for experienced women software engineers, aimed at helping more women reach the principal and staff level.",
         "bioRu": "Татьяна Якушева — ведущий архитектор программного обеспечения (Principal Software Architect) в Microsoft с более чем 25-летним опытом в разработке продуктов и управлении командами в крупных технологических компаниях и стартапах. В команде Azure Data она разрабатывает решения на основе искусственного интеллекта и глубоко работает с данными, AI и системами аналитики больших масштабов. До Microsoft работала в Amazon, Tableau и стартапе, не раз переходила с позиции инженера на позицию менеджера и обратно.\n\nТатьяна ведёт встречи-практикумы «Practicing AI Together» и групповые менторские встречи для опытных инженеров-разработчиц с целью помочь большему числу женщин выйти на уровень principal и staff.",
-        "photo": "/images/events/speaker-tatyana-yakushev.jpg",
+        "photo": "/images/events/speaker-tatyana-yakushev-d4d0140d79.jpg",
         "linkedin": "https://www.linkedin.com/in/tatyanay/",
         "website": null
       }
