@@ -1529,7 +1529,7 @@ export const events: EventItem[] = [
         "type": "p",
         "runs": [
           {
-            "text": "Зlease fill out a short form: "
+            "text": "Please fill out a short form: "
           },
           {
             "text": "https://forms.gle/CqGYFPGVqEDBrueQ7",
