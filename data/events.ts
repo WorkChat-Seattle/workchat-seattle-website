@@ -319,7 +319,7 @@ export const events: EventItem[] = [
         ]
       }
     ],
-    "cover": "/images/events/cover-careers-in-public-service-workshop-with-kendall-hodson-48ec659db8.jpg",
+    "cover": "/images/events/cover-careers-in-public-service-workshop-with-kendall-hodson-06d5f5814c.jpg",
     "speakers": [
       {
         "id": "kendall-hodson",
@@ -1853,7 +1853,7 @@ export const events: EventItem[] = [
         ]
       }
     ],
-    "cover": "/images/events/cover-practicing-ai-together-367596e4f8.jpg",
+    "cover": "/images/events/cover-practicing-ai-together-e9de7af002.jpg",
     "speakers": [
       {
         "id": "tatyana-yakushev",
