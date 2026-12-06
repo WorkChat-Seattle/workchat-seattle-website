@@ -10,7 +10,8 @@
  * Картинки оптимизируются при скачивании (решено 24.11, scripts/optimize-image.ts): JPG до 2048 px по ширине и до 600 КБ
  * сохраняется как есть; остальное — JPG до 2048 px, качество 85; PNG остаётся только при заметной прозрачности (> 1 % пикселей).
  * Картинки хранятся по содержимому (решено 19.11): имя — `cover-<серия>-<хеш>.ext` / `speaker-<имя>-<хеш>.ext`, где серия — slug
- * без даты в конце, хеш — первые 10 знаков sha256 уже оптимизированного файла. Если такой же файл (по содержимому) уже есть — берётся он, новый не пишется:
+ * без даты в конце, хеш — первые 10 знаков sha256 исходного файла из Notion (с 05.12; до этого — оптимизированного, что давало
+ * разные имена на macOS и в GitHub Action). Если файл с таким хешем уже есть — берётся он, новый не пишется:
  * у встреч одной серии и у разных событий с одинаковой обложкой один файл. Файлы cover-* / speaker-*, на которые больше не ссылается
  * ни одно событие, удаляются в конце (карты map-* не трогаются).
  * Координаты (lat, lng) для карты считаются здесь, а не в браузере: сначала берутся прежние из data/events.ts (если адрес тот же),
@@ -19,7 +20,7 @@
  * Результат — data/events.ts (коммитится, правится только этим скриптом). Токен и id баз — .env.local (NOTION_TOKEN, NOTION_DS_*).
  */
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, unlinkSync, writeFileSync } from "node:fs";
 import { extname, join } from "node:path";
 import { optimizeImage } from "./optimize-image";
 
@@ -119,15 +120,18 @@ const MANAGED = /^(cover|speaker)-/;
 const HASHED = /-[0-9a-f]{10}\.[a-z0-9]+$/;
 const sha = (buf: Buffer) => createHash("sha256").update(buf).digest("hex");
 
-/** Уже лежащие картинки: хеш содержимого → имя файла (строится один раз за запуск). */
+/**
+ * Уже лежащие картинки: хеш из имени (10 знаков) → имя файла (строится один раз за запуск).
+ * Хеш в имени — от исходного файла из Notion (с 05.12), поэтому файл заново не читается и не пересчитывается.
+ */
 let byHash: Map<string, string> | null = null;
 function existingByHash(): Map<string, string> {
   if (byHash) return byHash;
   byHash = new Map();
   if (existsSync(IMG_DIR)) {
-    // только файлы уже в новой схеме (с хешем в имени): старые `cover-<slug>.png` при первом запуске заменяются и удаляются как неиспользуемые
+    // только файлы в схеме с хешем в имени; прочие cover-* / speaker-* удаляются в конце как неиспользуемые
     for (const f of readdirSync(IMG_DIR).filter((f) => MANAGED.test(f) && HASHED.test(f)).sort()) {
-      const h = sha(readFileSync(join(IMG_DIR, f)));
+      const h = f.match(HASHED)![0].slice(1, 11);
       if (!byHash.has(h)) byHash.set(h, f);
     }
   }
@@ -135,8 +139,11 @@ function existingByHash(): Map<string, string> {
 }
 
 /**
- * Скачивает файл из свойства Notion и возвращает путь для сайта. Одинаковое содержимое — один файл:
- * если такой уже есть (у этого или другого события), возвращается он; иначе пишется `${name}-<хеш10>.ext`.
+ * Скачивает файл из свойства Notion и возвращает путь для сайта. Имя — `${name}-<хеш10>.ext`, хеш — от исходного
+ * файла из Notion, а не от оптимизированного: сжатие sharp на macOS и в GitHub Action (Linux) даёт чуть разные байты
+ * (пиксели расходятся на 1–2 из 255), и хеш от результата менял имена файлов туда и обратно (решено 05.12).
+ * Одинаковый исходный файл — один файл на сайте: если файл с таким хешем уже есть (у этого или другого события),
+ * возвращается он, без повторной оптимизации и записи.
  */
 async function download(fileProp: Props | undefined, name: string): Promise<string | null> {
   const f = fileProp?.files?.[0];
@@ -144,12 +151,13 @@ async function download(fileProp: Props | undefined, name: string): Promise<stri
   if (!src) return null;
   const res = await fetch(src);
   if (!res.ok) throw new Error(`Не скачалось фото ${name}: ${res.status}`);
-  const srcExt = (extname(new URL(src).pathname) || ".jpg").toLowerCase();
-  const { data, ext } = await optimizeImage(Buffer.from(await res.arrayBuffer()), srcExt);
-  const h = sha(data);
+  const input = Buffer.from(await res.arrayBuffer());
+  const h = sha(input).slice(0, 10);
   const known = existingByHash().get(h);
   if (known) return `/images/events/${known}`;
-  const file = `${name}-${h.slice(0, 10)}${ext}`;
+  const srcExt = (extname(new URL(src).pathname) || ".jpg").toLowerCase();
+  const { data, ext } = await optimizeImage(input, srcExt);
+  const file = `${name}-${h}${ext}`;
   mkdirSync(IMG_DIR, { recursive: true });
   writeFileSync(join(IMG_DIR, file), data);
   existingByHash().set(h, file);
