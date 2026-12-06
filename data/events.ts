@@ -210,7 +210,7 @@ export const events: EventItem[] = [
         ]
       }
     ],
-    "cover": "/images/events/cover-networking-meetup-with-accountant-alexsandra-litmanovich-a60d8b862e.jpg",
+    "cover": "/images/events/cover-networking-meetup-with-accountant-alexsandra-litmanovich-ff05f7e735.jpg",
     "speakers": [
       {
         "id": "alexsandra-litmanovich",
@@ -319,7 +319,7 @@ export const events: EventItem[] = [
         ]
       }
     ],
-    "cover": "/images/events/cover-careers-in-public-service-workshop-with-kendall-hodson-48ec659db8.jpg",
+    "cover": "/images/events/cover-careers-in-public-service-workshop-with-kendall-hodson-8efa8cfc4b.jpg",
     "speakers": [
       {
         "id": "kendall-hodson",
@@ -443,7 +443,7 @@ export const events: EventItem[] = [
         ]
       }
     ],
-    "cover": "/images/events/cover-career-proof-yourself-linkedin-positioning-2389192f06.jpg",
+    "cover": "/images/events/cover-career-proof-yourself-linkedin-positioning-c59d385c00.jpg",
     "speakers": [
       {
         "id": "oxana-willeke",
@@ -452,7 +452,7 @@ export const events: EventItem[] = [
         "company": "Oxana Willeke Coaching",
         "bio": "Oxana Willeke is the founder of Oxana Willeke Coaching and an executive career strategist and communication coach for senior tech, corporate and international professionals, named Influence Digest's Top Career Coach in Seattle for 2025. She brings 8+ years in partner and project management, 12+ years of public speaking and 3 years of recruiting to her work on LinkedIn optimization, resumes, interview preparation, job search strategy and AI-powered job search tools.",
         "bioRu": "Оксана Виллеке — основательница Oxana Willeke Coaching, карьерный стратег и коуч по коммуникации для руководителей и специалистов из IT и корпораций, в том числе международных; лучший карьерный коуч Сиэтла 2025 года по версии Influence Digest. Опирается на более чем 8 лет в управлении партнёрствами и проектами, более 12 лет публичных выступлений и 3 года в рекрутинге: оптимизация LinkedIn, резюме, подготовка к интервью, стратегия поиска работы и AI-инструменты для поиска работы.",
-        "photo": "/images/events/speaker-oxana-willeke-2970bd0152.jpg",
+        "photo": "/images/events/speaker-oxana-willeke-9b9f78b0f2.jpg",
         "linkedin": "https://www.linkedin.com/in/oksanawilleke/",
         "website": "https://oxanawillekecoaching.com"
       }
@@ -1411,7 +1411,7 @@ export const events: EventItem[] = [
         ]
       }
     ],
-    "cover": "/images/events/cover-practicing-ai-together-9d95949cda.jpg",
+    "cover": "/images/events/cover-practicing-ai-together-021ee90892.jpg",
     "speakers": [
       {
         "id": "tatyana-yakushev",
@@ -1722,7 +1722,7 @@ export const events: EventItem[] = [
         ]
       }
     ],
-    "cover": "/images/events/cover-practicing-ai-together-e9de7af002.jpg",
+    "cover": "/images/events/cover-practicing-ai-together-057f740aaa.jpg",
     "speakers": [
       {
         "id": "tatyana-yakushev",
@@ -1733,6 +1733,88 @@ export const events: EventItem[] = [
         "bioRu": "Татьяна Якушева — ведущий архитектор программного обеспечения (Principal Software Architect) в Microsoft с более чем 25-летним опытом в разработке продуктов и управлении командами в крупных технологических компаниях и стартапах. В команде Azure Data она разрабатывает решения на основе искусственного интеллекта и глубоко работает с данными, AI и системами аналитики больших масштабов. До Microsoft работала в Amazon, Tableau и стартапе, не раз переходила с позиции инженера на позицию менеджера и обратно.\n\nТатьяна ведёт встречи-практикумы «Practicing AI Together» и групповые менторские встречи для опытных инженеров-разработчиц с целью помочь большему числу женщин выйти на уровень principal и staff.",
         "photo": "/images/events/speaker-tatyana-yakushev-d4d0140d79.jpg",
         "linkedin": "https://www.linkedin.com/in/tatyanay/",
+        "website": null
+      }
+    ]
+  },
+  {
+    "slug": "claude-for-web-site-creation",
+    "title": "Claude for Web Site Creation",
+    "titleRu": "Claude для создания сайта",
+    "start": "2026-12-17T19:00:00.000-08:00",
+    "end": "2026-12-17T20:30:00.000-08:00",
+    "language": "Russian",
+    "format": "Online",
+    "placeName": null,
+    "address": null,
+    "lat": null,
+    "lng": null,
+    "mapsLink": null,
+    "registrationLink": "https://www.zeffy.com/en-US/ticketing/claude-for-web-site-creation",
+    "joinLink": null,
+    "recordingLink": null,
+    "tags": [
+      "Hands-on AI",
+      "Personal Brand",
+      "Career Growth"
+    ],
+    "short": "A practical, hands-on session on using Claude to create or improve your website",
+    "shortRu": "Практическое занятие о том, как использовать Claude для создания сайта",
+    "description": [
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Join WorkChat Seattle for a practical, hands-on session on using Claude to create or improve your website 💻✨. Together with Sasha Slesarchuk, our beloved volunteer and marketing specialist, we'll walk through real examples and give you space to try tools that can support your professional growth."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Whether you're updating a portfolio, launching a nonprofit or small business page, or refining your existing website, this webinar should be useful for you. Expect clear guidance, peer support, and time for questions at the end, in a welcoming community."
+          }
+        ]
+      }
+    ],
+    "descriptionRu": [
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Обновляете портфолио? Делаете сайт для некоммерческой организации или малого бизнеса? Давно собираетесь доработать свой сайт, но никак не доходят руки?"
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Присоединяйтесь к WorkChat Seattle на воркшопе о том, как использовать Claude для создания или улучшения сайта 💻✨. Ведёт встречу Саша Слесарчук — наша любимая волонтёр и маркетолог, которая сама не раз проходила этот путь."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "runs": [
+          {
+            "text": "Мы разберём реальные примеры и дадим вам время попробовать инструменты самим — спокойно, в своём темпе и без ощущения, что вы чего-то не знаете."
+          }
+        ]
+      }
+    ],
+    "cover": "/images/events/cover-claude-for-web-site-creation-5ef7fb95e9.jpg",
+    "speakers": [
+      {
+        "id": "oleksandra-sasha-slesarchuk",
+        "name": "Oleksandra (Sasha) Slesarchuk",
+        "position": "Marketing Specialist",
+        "company": "",
+        "bio": "Sasha is a marketing specialist with experience across digital marketing, email lifecycle management, campaign strategy, and analytics, spanning nonprofit, B2B construction, digital advertising agency, and automotive dealership (Volkswagen, Skoda, Mazda) environments, and a longtime WorkChat Seattle volunteer. She owns marketing end to end — email programs, social strategy, paid campaign strategy, and the analytics infrastructure that turns data into clear decisions — bringing both hands-on execution and the process discipline to keep CRM data and reporting clean and reliable.",
+        "bioRu": "Саша — маркетолог с опытом в цифровом маркетинге, email-рассылках, стратегии кампаний и аналитике — работала в некоммерческом секторе, B2B-строительстве, digital-агентстве и у автодилеров (Volkswagen, Skoda, Mazda). Она ведёт маркетинг от начала до конца, включая email-программы, стратегию в соцсетях, платные кампании и аналитическую инфраструктуру.",
+        "photo": "/images/events/speaker-oleksandra-sasha-slesarchuk-e9f68b9aee.jpg",
+        "linkedin": "https://www.linkedin.com/in/oleksandra-slesarchuk/",
         "website": null
       }
     ]
@@ -1853,7 +1935,7 @@ export const events: EventItem[] = [
         ]
       }
     ],
-    "cover": "/images/events/cover-practicing-ai-together-367596e4f8.jpg",
+    "cover": "/images/events/cover-practicing-ai-together-057f740aaa.jpg",
     "speakers": [
       {
         "id": "tatyana-yakushev",
