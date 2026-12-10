@@ -361,7 +361,7 @@ export const events: EventItem[] = [
         "type": "p",
         "runs": [
           {
-            "text": "A free 90-minute live session to help job seekers, career changers, and business owners show up on LinkedIn in a way that actually attracts the right opportunities. Hosted by career strategist Oksana Willeke."
+            "text": "A free 90-minute live session to help job seekers, career changers, and business owners show up on LinkedIn in a way that actually attracts the right opportunities. Hosted by career strategist Oxana Willeke."
           }
         ]
       },
@@ -378,7 +378,7 @@ export const events: EventItem[] = [
         "items": [
           [
             {
-              "text": "the VALUE LinkedIn headline formula — the framework Oksana uses with clients that doubles their profile search results — plus an AI prompt to tailor it to your role;"
+              "text": "the VALUE LinkedIn headline formula — the framework Oxana uses with clients that doubles their profile search results — plus an AI prompt to tailor it to your role;"
             }
           ],
           [
@@ -398,7 +398,7 @@ export const events: EventItem[] = [
           ],
           [
             {
-              "text": "honest, encouraging feedback from peers and from Oksana;"
+              "text": "honest, encouraging feedback from peers and from Oxana;"
             }
           ],
           [
