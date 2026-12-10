@@ -1,13 +1,14 @@
 import type { AnchorHTMLAttributes } from "react";
 import { externalProps, needsNewTabLabel } from "@/lib/links";
-import { emailPath, facebookPath, linkedinPath } from "./glyphs";
+import { emailPath, facebookPath, linkedinPath, websitePath } from "./glyphs";
 
-export type Network = "linkedin" | "facebook" | "email";
+export type Network = "linkedin" | "facebook" | "email" | "website";
 
 const paths: Record<Network, string> = {
   linkedin: linkedinPath,
   facebook: facebookPath,
   email: emailPath,
+  website: websitePath,
 };
 
 /**
@@ -15,6 +16,7 @@ const paths: Record<Network, string> = {
  * Тёмный круг, светлый глиф. Hover / focus: цвета не меняются (в макете hover = default), только увеличение scale(1.1)
  * за 350 ms (`--social-scale`); при prefers-reduced-motion — без анимации.
  * linkedin / facebook — внешние ссылки в новой вкладке; `label` — подпись для скринридера (a11y.linkedin / a11y.facebook), к ней добавляется `newTabLabel` (a11y.newTab).
+ * website — личный или рабочий сайт ментора, ведёт себя как linkedin / facebook (a11y.mentorWebsite + a11y.newTab).
  * email — `mailto:` с `target="_blank"` через externalProps (веб-почта открывается в новой вкладке, сайт остаётся), но без `newTabLabel`: у тех, у кого почта в приложении, вкладка не откроется; подпись — a11y.emailUs.
  */
 export function ButtonSocial({

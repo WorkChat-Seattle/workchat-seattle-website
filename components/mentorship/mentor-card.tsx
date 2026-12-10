@@ -1,14 +1,15 @@
 import { Avatar } from "@/components/ui/avatar";
 import { ButtonSocial } from "@/components/ui/button-social";
 import { ButtonLink } from "@/components/ui/button";
+import { MentorBio } from "@/components/mentorship/mentor-bio";
+import { MentorRole } from "@/components/mentorship/mentor-role";
 import type { Mentor } from "@/data/mentors";
 import { localePath, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
-import { mentorBio, mentorRole } from "@/lib/mentors";
 
 /**
  * Карточка ментора (Figma: card-mentor `1010:1323`, option neutral | dark-neutral × size). Отступы 36 / 40 / 20 (снизу 56),
- * внутри: аватар 90 (mobile 64) + имя (feature) и должность, био, внизу LinkedIn / Facebook и «View profile» (264; mobile — на всю ширину).
+ * внутри: аватар 90 (mobile 64) + имя (feature) и должность, био, внизу LinkedIn / Facebook / сайт и «View profile» (264; mobile — на всю ширину).
  * Desktop — высота от 472, подвал прижат к низу, от био не ближе 40 (gap-10 + flex-1; карточки ряда одной высоты); tablet / mobile — подвал через 40. Фон: neutral → muted (`tone`).
  * Только те кнопки соцсетей, ссылки на которые есть в Notion.
  */
@@ -36,9 +37,11 @@ export function MentorCard({
             <Avatar src={mentor.photo} size={90} className="size-16 md:row-span-2 md:size-22.5" />
           ) : null}
           <h3 className="text-feature text-text-heading md:self-end">{mentor.name}</h3>
-          <p className="text-body col-span-2 text-text-body md:col-span-1 md:self-start">{mentorRole(mentor)}</p>
+          <p className="text-body col-span-2 text-text-body md:col-span-1 md:self-start">
+            <MentorRole mentor={mentor} newTabLabel={t["a11y.newTab"]} />
+          </p>
         </div>
-        <p className="text-body whitespace-pre-line text-text-body">{mentorBio(mentor, lang)}</p>
+        <p className="text-body whitespace-pre-line text-text-body"><MentorBio mentor={mentor} lang={lang} newTabLabel={t["a11y.newTab"]} /></p>
       </div>
       <div className="flex flex-col gap-10 md:flex-row md:items-center md:justify-between">
         <div className="flex items-center gap-2.5">
@@ -55,6 +58,14 @@ export function MentorCard({
               network="facebook"
               href={mentor.facebook}
               label={t["a11y.personFacebook"].replace("{name}", mentor.name)}
+              newTabLabel={t["a11y.newTab"]}
+            />
+          ) : null}
+          {mentor.website ? (
+            <ButtonSocial
+              network="website"
+              href={mentor.website}
+              label={t["a11y.mentorWebsite"].replace("{name}", mentor.name)}
               newTabLabel={t["a11y.newTab"]}
             />
           ) : null}

@@ -72,6 +72,7 @@
   "a11y.slideN": "Отзыв {n} из {total}",
   "a11y.speakerLinkedin": "{name} в LinkedIn",
   "a11y.personFacebook": "{name} в Facebook",
+  "a11y.mentorWebsite": "Сайт: {name}",
   "footer.tagline": "Помогаем женщинам\nстроить карьеру",
   "footer.privacy": "Политика конфиденциальности",
   "footer.cookieSettings": "Настройки cookie",

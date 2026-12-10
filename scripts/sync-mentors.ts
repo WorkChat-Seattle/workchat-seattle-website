@@ -58,6 +58,12 @@ const text = (p: Props | undefined): string => {
   return arr.map((t) => t.plain_text).join("").trim();
 };
 const url = (p: Props | undefined): string => p?.url ?? "";
+/** Website часто вписывают без протокола — дополняем https://, иначе ссылка считалась бы внутренней. */
+const siteUrl = (p: Props | undefined): string | null => {
+  const v = url(p).trim();
+  if (!v) return null;
+  return /^https?:\/\//i.test(v) ? v : `https://${v}`;
+};
 const names = (p: Props | undefined): string[] => ((p?.multi_select ?? []) as { name: string }[]).map((t) => t.name);
 const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
@@ -139,7 +145,7 @@ async function main() {
       photo: photo?.path ?? null,
       linkedin: url(pr.LinkedIn) || null,
       facebook: url(pr.Facebook) || null,
-      website: url(pr.Website) || null,
+      website: siteUrl(pr.Website),
       email: (pr.Email?.email as string | null) ?? null,
       order: (pr.Order?.number as number | null) ?? 999,
     });
