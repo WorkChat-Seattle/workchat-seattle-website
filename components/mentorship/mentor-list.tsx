@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 /**
  * Список карточек менторов с кнопкой «View all mentors» (docs/decisions-2026-11-05.md, п. 1). Карточки сверх `visible` всегда
  * в HTML (`hidden`), кнопка разворачивает их на месте и может вернуть «Show fewer»; без лишних карточек кнопки нет.
- * Если на экране нечётное число карточек, в конец добавляется заглушка (она всегда в HTML и скрывается через `hidden`, чтобы
+ * Desktop: если на экране нечётное число карточек, в конец добавляется заглушка (в одной колонке она не нужна) (она всегда в HTML и скрывается через `hidden`, чтобы
  * анимация появления её не пропустила).
  * Раскладка: desktop — две колонки без зазора, tablet — одна колонка без зазора, mobile — одна колонка через 20.
  */
@@ -34,7 +34,7 @@ export function MentorList({
             {item.node}
           </li>
         ))}
-        <li className="flex" hidden={shown % 2 === 0} aria-hidden="true">
+        <li className="hidden xl:flex" hidden={shown % 2 === 0} aria-hidden="true">
           <MentorCardPlaceholder />
         </li>
       </ul>

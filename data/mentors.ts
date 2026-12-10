@@ -62,8 +62,8 @@ export const mentors: Mentor[] = [
     "order": 2
   },
   {
-    "slug": "oksana-willeke",
-    "name": "Oksana Willeke",
+    "slug": "oxana-willeke",
+    "name": "Oxana Willeke",
     "position": "Founder & Career Coach",
     "company": "Oxana Willeke Coaching",
     "industry": [
@@ -77,7 +77,7 @@ export const mentors: Mentor[] = [
     ],
     "bio": "I'm the founder of Oxana Willeke Coaching, a career coach and former recruiter who has sat on both sides of the hiring table. I work mainly with mid-career and senior professionals, including many in tech, and was named Influence Digest's Top Career Coach in Seattle for 2025. My background combines 8+ years in partner and project management, 3 years in recruiting, and 12+ years of public speaking.\n\nHere are the topics I can help you with:\n- Job search strategy\n- Resume, LinkedIn & portfolio feedback\n- Interview preparation\n- Career growth and advancement\n- Public speaking",
     "bioRu": "Я основательница Oxana Willeke Coaching, карьерный коуч и бывший рекрутер — видела процесс найма с обеих сторон. Работаю в основном со специалистами среднего и старшего уровня, в том числе из IT; признана Influence Digest лучшим карьерным коучем Сиэтла 2025 года. За плечами больше 8 лет в управлении партнёрствами и проектами, 3 года в рекрутинге и более 12 лет опыта публичных выступлений.\n\nС чем я могу помочь:\n- стратегия поиска работы\n- резюме, LinkedIn и портфолио\n- подготовка к собеседованиям\n- карьерный рост\n- публичные выступления",
-    "photo": "/images/mentors/mentor-oksana-willeke.jpg",
+    "photo": "/images/mentors/mentor-oxana-willeke.jpg",
     "linkedin": "https://www.linkedin.com/in/oksanawilleke",
     "facebook": "https://www.facebook.com/oksana.willeke",
     "website": "https://oxanawillekecoaching.com",

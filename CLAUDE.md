@@ -279,7 +279,7 @@ Mobile-first. В Tailwind: `--breakpoint-*: initial; --breakpoint-md: 768px; --b
 
 ### Менторы
 - **Mentorship:** карточки `card-mentor` — LinkedIn, Facebook, сайт и «View profile» → `/mentors/[slug]`. Кнопка «View all mentors» — `<button aria-expanded aria-controls>`, разворачивает остальные карточки на месте; по умолчанию видно 4 (`MENTORS_VISIBLE`), кнопка есть, только если менторов больше (с 09.12, было 2). Скрытые карточки — в HTML (`hidden`).
-- **Заглушка (с 09.12):** если на экране нечётное число карточек, в конце списка — `MentorCardPlaceholder` (`card-mentor` option=placeholder) на всех размерах.
+- **Заглушка (с 09.12):** если на экране нечётное число карточек, в конце списка — `MentorCardPlaceholder` (`card-mentor` option=placeholder). Только desktop (≥1280, две колонки).
 - **Сайт ментора (с 09.12):** поле Website в Notion. Если заполнено — кнопка-глобус `button-social` logo=website (linkedin → facebook → website) и «@ Компания» становится ссылкой. «@ Компания» всегда body-bold-accent, должность — body (`MentorRole`).
 - **Mentor info:** «Get connected» в `mentor-profile` — `<a href="mailto:{email}">`; показывать только при наличии email и Consent received. LinkedIn — `button-social`.
 - Публикуются только карточки с Consent received; порядок — поле Order.
