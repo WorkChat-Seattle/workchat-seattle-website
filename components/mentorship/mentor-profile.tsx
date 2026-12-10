@@ -1,15 +1,16 @@
 import { RingPhoto } from "@/components/ui/ring-photo";
 import { ButtonSocial } from "@/components/ui/button-social";
 import { ButtonLink } from "@/components/ui/button";
+import { MentorRole } from "@/components/mentorship/mentor-role";
 import type { Mentor } from "@/data/mentors";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
-import { mentorBio, mentorRole, mentorTags } from "@/lib/mentors";
+import { mentorBio, mentorTags } from "@/lib/mentors";
 
 /**
  * Профиль ментора (Figma: mentor-profile `1145:12181`, profile-card: 1440 `1145:12187`, 768 `1240:16017`, mobile `1145:12208`).
  * Карточка bg/card-neutral. Desktop: отступы 80 / 40 слева / 150 справа, фото 375 (обводка 15) и колонка 600 через 36; имя (h1, стиль h2),
- * в строке LinkedIn / Facebook и должность (bold), био, Expertise и Industry в ряд, «Get connected». Tablet: отступы 40, фото 212 (обводка 11)
+ * в строке LinkedIn / Facebook / сайт и должность («@ Company» — bold), био, Expertise и Industry в ряд, «Get connected». Tablet: отступы 40, фото 212 (обводка 11)
  * слева, справа имя, должность, соцсети; ниже био, подписи столбиком, кнопка по центру 300. Mobile: отступы 20, фото на всю ширину, ниже всё в столбец,
  * кнопка на всю ширину. «Get connected» — `mailto:` только если у ментора есть email (Consent received проверил sync).
  */
@@ -31,7 +32,9 @@ export function MentorProfile({ mentor, lang, t }: { mentor: Mentor; lang: Local
       <div className="flex flex-col gap-5 pt-5 md:col-start-2 md:pt-0 xl:mt-5.5">
         <h1 className="text-h2 text-text-heading">{mentor.name}</h1>
         <div className="flex flex-col gap-5 xl:flex-row xl:items-center xl:gap-9">
-          <p className="text-body-bold-accent text-text-body xl:order-2">{mentorRole(mentor)}</p>
+          <p className="text-body text-text-body xl:order-2">
+            <MentorRole mentor={mentor} newTabLabel={t["a11y.newTab"]} />
+          </p>
           <Socials mentor={mentor} t={t} />
         </div>
       </div>
@@ -70,9 +73,9 @@ export function MentorProfile({ mentor, lang, t }: { mentor: Mentor; lang: Local
 }
 
 function Socials({ mentor, t }: { mentor: Mentor; t: Dictionary }) {
-  if (!mentor.linkedin && !mentor.facebook) return null;
+  if (!mentor.linkedin && !mentor.facebook && !mentor.website) return null;
   return (
-    <div className="flex items-center gap-2.5">
+    <div className="flex shrink-0 items-center gap-2.5">
       {mentor.linkedin ? (
         <ButtonSocial
           network="linkedin"
@@ -86,6 +89,14 @@ function Socials({ mentor, t }: { mentor: Mentor; t: Dictionary }) {
           network="facebook"
           href={mentor.facebook}
           label={t["a11y.personFacebook"].replace("{name}", mentor.name)}
+          newTabLabel={t["a11y.newTab"]}
+        />
+      ) : null}
+      {mentor.website ? (
+        <ButtonSocial
+          network="website"
+          href={mentor.website}
+          label={t["a11y.mentorWebsite"].replace("{name}", mentor.name)}
           newTabLabel={t["a11y.newTab"]}
         />
       ) : null}

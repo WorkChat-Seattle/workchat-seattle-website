@@ -213,6 +213,9 @@ figmaAssets.push(
   { nodeId: "I1047:7243;1013:1369", name: "logo-adplist", format: "png", scale: 2, dir: "mentorship" },
 );
 
+// Mentorship: рисунок на карточке-заглушке (card-mentor option=placeholder). Один и тот же на всех размерах — берём desktop.
+figmaAssets.push({ nodeId: "2074:17183", name: "mentor-placeholder-route", format: "svg", scale: 1, dir: "mentorship" });
+
 // Volunteer (`1003:4794`): четыре фото-плитки card-image в разных обрезках (desktop / tablet / mobile); номера 1…4 — по порядку в макете. Mobile-плитки 2–4 в Figma скрыты (не рендерятся) — берём заливку узла (fill).
 figmaAssets.push(
   { nodeId: "1047:7014", name: "volunteer-photo-1-desktop", format: "jpg", scale: 2, dir: "volunteer" },
