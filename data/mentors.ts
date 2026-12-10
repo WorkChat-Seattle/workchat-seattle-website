@@ -42,26 +42,6 @@ export const mentors: Mentor[] = [
     "order": 1
   },
   {
-    "slug": "tatyana-yakushev",
-    "name": "Tatyana Yakushev",
-    "position": "Principal Software Architect",
-    "company": "Microsoft",
-    "industry": [
-      "Technology"
-    ],
-    "expertise": [
-      "Software Engineering"
-    ],
-    "bio": "I am a Principal Software Architect at Microsoft with deep expertise in data, AI, and large‑scale analytics systems. Previously I've worked at Amazon, Tableau and a startup. I've switched between software engineer and manager roles multiple times.\n\nBesides running \"Practicing AI Together\" group, I am starting a group mentoring sessions for experienced female software engineers focused on helping more women reach principal/staff level.",
-    "bioRu": "Татьяна Якушева — ведущий архитектор программного обеспечения с более чем 25-летним опытом в разработке продуктов и управлении командами как в крупнейших технологических компаниях, так и в стартапах. Татьяна разрабатывает решения на основе искусственного интеллекта в команде Azure Data в Microsoft, помогая людям и компаниям раскрывать потенциал данных.\n\nТатьяна с удовольствием делится своим опытом, выступает в роли ментора и проводит воркшопы «Practicing AI Together», вдохновляя женщин осваивать техническую сферу и ставить амбициозные карьерные цели.",
-    "photo": "/images/mentors/mentor-tatyana-yakushev.jpg",
-    "linkedin": "https://www.linkedin.com/in/tatyanay/",
-    "facebook": "https://www.facebook.com/tatyana.yakushev",
-    "website": null,
-    "email": "mtanya@gmail.com",
-    "order": 2
-  },
-  {
     "slug": "oxana-willeke",
     "name": "Oxana Willeke",
     "position": "Founder & Career Coach",
@@ -82,6 +62,26 @@ export const mentors: Mentor[] = [
     "facebook": "https://www.facebook.com/oksana.willeke",
     "website": "https://oxanawillekecoaching.com",
     "email": "oksana@willeke.com",
+    "order": 2
+  },
+  {
+    "slug": "tatyana-yakushev",
+    "name": "Tatyana Yakushev",
+    "position": "Principal Software Architect",
+    "company": "Microsoft",
+    "industry": [
+      "Technology"
+    ],
+    "expertise": [
+      "Software Engineering"
+    ],
+    "bio": "I am a Principal Software Architect at Microsoft with deep expertise in data, AI, and large‑scale analytics systems. Previously I've worked at Amazon, Tableau and a startup. I've switched between software engineer and manager roles multiple times.\n\nBesides running \"Practicing AI Together\" group, I am starting a group mentoring sessions for experienced female software engineers focused on helping more women reach principal/staff level.",
+    "bioRu": "Татьяна Якушева — ведущий архитектор программного обеспечения с более чем 25-летним опытом в разработке продуктов и управлении командами как в крупнейших технологических компаниях, так и в стартапах. Татьяна разрабатывает решения на основе искусственного интеллекта в команде Azure Data в Microsoft, помогая людям и компаниям раскрывать потенциал данных.\n\nТатьяна с удовольствием делится своим опытом, выступает в роли ментора и проводит воркшопы «Practicing AI Together», вдохновляя женщин осваивать техническую сферу и ставить амбициозные карьерные цели.",
+    "photo": "/images/mentors/mentor-tatyana-yakushev.jpg",
+    "linkedin": "https://www.linkedin.com/in/tatyanay/",
+    "facebook": "https://www.facebook.com/tatyana.yakushev",
+    "website": null,
+    "email": "mtanya@gmail.com",
     "order": 3
   }
 ];
