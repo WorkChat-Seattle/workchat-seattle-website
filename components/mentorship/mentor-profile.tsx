@@ -1,11 +1,12 @@
 import { RingPhoto } from "@/components/ui/ring-photo";
 import { ButtonSocial } from "@/components/ui/button-social";
 import { ButtonLink } from "@/components/ui/button";
+import { MentorBio } from "@/components/mentorship/mentor-bio";
 import { MentorRole } from "@/components/mentorship/mentor-role";
 import type { Mentor } from "@/data/mentors";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
-import { mentorBio, mentorTags } from "@/lib/mentors";
+import { mentorTags } from "@/lib/mentors";
 
 /**
  * Профиль ментора (Figma: mentor-profile `1145:12181`, profile-card: 1440 `1145:12187`, 768 `1240:16017`, mobile `1145:12208`).
@@ -39,7 +40,7 @@ export function MentorProfile({ mentor, lang, t }: { mentor: Mentor; lang: Local
         </div>
       </div>
       <p className="text-body whitespace-pre-line text-text-body md:col-span-2 xl:col-span-1 xl:col-start-2">
-        {mentorBio(mentor, lang)}
+        <MentorBio mentor={mentor} lang={lang} newTabLabel={t["a11y.newTab"]} />
       </p>
       {expertise.length || industry.length || mentor.email ? (
         <div className="flex flex-col gap-5 md:col-span-2 xl:col-span-1 xl:col-start-2 xl:gap-10">

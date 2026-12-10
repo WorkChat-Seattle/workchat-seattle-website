@@ -1,11 +1,11 @@
 import { Avatar } from "@/components/ui/avatar";
 import { ButtonSocial } from "@/components/ui/button-social";
 import { ButtonLink } from "@/components/ui/button";
+import { MentorBio } from "@/components/mentorship/mentor-bio";
 import { MentorRole } from "@/components/mentorship/mentor-role";
 import type { Mentor } from "@/data/mentors";
 import { localePath, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
-import { mentorBio } from "@/lib/mentors";
 
 /**
  * Карточка ментора (Figma: card-mentor `1010:1323`, option neutral | dark-neutral × size). Отступы 36 / 40 / 20 (снизу 56),
@@ -41,7 +41,7 @@ export function MentorCard({
             <MentorRole mentor={mentor} newTabLabel={t["a11y.newTab"]} />
           </p>
         </div>
-        <p className="text-body whitespace-pre-line text-text-body">{mentorBio(mentor, lang)}</p>
+        <p className="text-body whitespace-pre-line text-text-body"><MentorBio mentor={mentor} lang={lang} newTabLabel={t["a11y.newTab"]} /></p>
       </div>
       <div className="flex flex-col gap-10 md:flex-row md:items-center md:justify-between">
         <div className="flex items-center gap-2.5">
