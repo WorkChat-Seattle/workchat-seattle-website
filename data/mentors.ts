@@ -51,7 +51,7 @@ export const mentors: Mentor[] = [
     ],
     "expertise": [
       "Job-search strategy",
-      "Resume / LinkedIn / Portfolio feedback",
+      "Resume / LinkedIn feedback",
       "Interview preparation",
       "Career advancement and promotion"
     ],
